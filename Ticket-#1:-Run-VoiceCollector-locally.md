@@ -33,6 +33,16 @@ flask run --debug
 ### Issues
 - Getting ffmpeg set up. For windows, the link at: https://github.com/jiaaro/pydub#getting-ffmpeg-set-up tells you to "Download and extract libav" from a provided link, but that link no longer exists. This causes issues when running the program and submitting audio files. This is addressed by following (*) step above
 
-
-
-
+- Following the above installation steps, the following libraries were still required to be installed: Run ```pip install```:
+- flask
+- flask_cors
+- jsonschema
+- botocore
+- pymysql
+- python-dotenv
+- boto3
+- jiwer
+- metaphone
+- pydub
+- huggingsound
+- webrtcvad
