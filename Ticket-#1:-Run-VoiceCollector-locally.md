@@ -2,7 +2,7 @@
 
 ## Client Side:
 - Install the yarn extension at Link: https://marketplace.visualstudio.com/items?itemName=gamunu.vscode-yarn
-- Ensure you are in the 'web' directory and run ``` npm install ```
+- Ensure you are in the 'web' directory and run ``` npm install -g yarn ```
 - Follow directions in the 'web' README.md
 
 ### No known issues
